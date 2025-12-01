@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    /* Language and Environment */
+    "target": "es6" /* Modern JS output */,
+    "module": "nodenext" /* Node ESM/CJS compatibility */,
+    "moduleResolution": "nodenext",
+    "lib": ["es2020"],
+
+    /* Paths */
+    "rootDir": "./src" /* Where .ts files live */,
+    "outDir": "./dist" /* Where .js files go */,
+
+    /* Interop & Types */
+    "esModuleInterop": true,
+    "types": ["node"] /* Load Node.js type definitions */,
+    "skipLibCheck": true,
+
+    /* Strictness */
+    "strict": true,
+    "noImplicitAny": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+
+    /* Emit Controls */
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    "noEmitOnError": true
+  },
+  "include": ["src/**/*.ts", "src/inheritance"],
+  "exclude": ["node_modules", "dist"]
+}
